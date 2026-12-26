@@ -18,11 +18,11 @@ export const MyComposition = () => (
   />
 );
 
-const ink = "#102d40",
+export const ink = "#102d40",
   white = "#f6faf6",
   gold = "#ffca50",
   steel = "#9ebac2";
-const Rig = () => (
+export const Rig = () => (
   <g fill={ink}>
     <path d="M716 220H1204L1180 260H740Z" />
     <path d="M730 242H1190L1184 253H736Z" fill="#ed6744" />
@@ -40,9 +40,9 @@ const Rig = () => (
 );
 
 // Shared coordinates keep the bubbles inside the failed cement.
-const crackY = [922, 945, 969, 991, 1016];
-const crackX = [960, 976, 948, 968, 960];
-const Section = () => (
+export const crackY = [922, 945, 969, 991, 1016];
+export const crackX = [960, 976, 948, 968, 960];
+export const Section = ({ failed = true }) => (
   <g>
     <rect width="1920" height="1080" fill="#e4f3ef" />
     <rect y="248" width="1920" height="400" fill="#287889" />
@@ -116,13 +116,15 @@ const Section = () => (
         fill="#897865"
       />
     ))}
-    <polyline
-      points={crackY.map((y, i) => [crackX[i], y].join(",")).join(" ")}
-      fill="none"
-      stroke="#091e30"
-      strokeWidth="16"
-      strokeLinejoin="round"
-    />
+    {failed && (
+      <polyline
+        points={crackY.map((y, i) => [crackX[i], y].join(",")).join(" ")}
+        fill="none"
+        stroke="#091e30"
+        strokeWidth="16"
+        strokeLinejoin="round"
+      />
+    )}
     <Rig />
   </g>
 );
@@ -163,7 +165,7 @@ const Gas = () => {
   );
 };
 
-const Label = ({
+export const Label = ({
   x,
   y,
   end,
