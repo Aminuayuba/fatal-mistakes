@@ -1,0 +1,1026 @@
+[
+  [
+    {
+      "text": "This number\nshould have stopped everything.",
+      "startMs": 0,
+      "endMs": 2875,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "On the evening of 20 April 2010,",
+      "startMs": 2875,
+      "endMs": 5800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "a crew on one of the world’s\nadvanced drilling rigs",
+      "startMs": 5800,
+      "endMs": 8912,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "was testing whether\ntheir well was sealed.",
+      "startMs": 8912,
+      "endMs": 12125,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The pressure said something was wrong.",
+      "startMs": 12125,
+      "endMs": 14775,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "They found an explanation for it,",
+      "startMs": 14775,
+      "endMs": 16800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "accepted the test, and carried on.",
+      "startMs": 16800,
+      "endMs": 19550,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Less than two hours later,\nthe rig exploded.",
+      "startMs": 19550,
+      "endMs": 23075,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Eleven people never came home.",
+      "startMs": 23075,
+      "endMs": 25825,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "This is the story of the warning signs",
+      "startMs": 25825,
+      "endMs": 28338,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "before the Deepwater Horizon disaster,",
+      "startMs": 28338,
+      "endMs": 30925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and why capable people\ndid not act on them in time.",
+      "startMs": 30925,
+      "endMs": 34600,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "The well was called Macondo.",
+      "startMs": 0,
+      "endMs": 2450,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It sat in the Gulf of Mexico,",
+      "startMs": 2450,
+      "endMs": 4425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "under about 5,000 feet of water.",
+      "startMs": 4425,
+      "endMs": 7475,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "From the sea surface,",
+      "startMs": 7475,
+      "endMs": 8925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "it reached about 18,360 feet down,",
+      "startMs": 8925,
+      "endMs": 12725,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "into rock holding oil and gas\nunder enormous pressure.",
+      "startMs": 12725,
+      "endMs": 16850,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "BP was the operator.",
+      "startMs": 16850,
+      "endMs": 19400,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Transocean owned the Deepwater Horizon",
+      "startMs": 19400,
+      "endMs": 22100,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and employed the drilling crew.",
+      "startMs": 22100,
+      "endMs": 24175,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Halliburton did the cement work.",
+      "startMs": 24175,
+      "endMs": 26825,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "To keep a well under control,\nyou need barriers.",
+      "startMs": 26825,
+      "endMs": 30425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Heavy drilling fluid, called mud,",
+      "startMs": 30425,
+      "endMs": 32600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "pushes back against the oil and gas.",
+      "startMs": 32600,
+      "endMs": 35400,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Steel pipe, called casing,\nlines the hole.",
+      "startMs": 35400,
+      "endMs": 38650,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Cement seals the gaps and the bottom.",
+      "startMs": 38650,
+      "endMs": 41525,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "And on the seabed sits\nthe blowout preventer,",
+      "startMs": 41525,
+      "endMs": 44550,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "a tall stack of valves\nmeant to shut the well in an emergency.",
+      "startMs": 44550,
+      "endMs": 48750,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "By 20 April, drilling was over.",
+      "startMs": 48750,
+      "endMs": 52050,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The job now was to seal\nthe well temporarily,",
+      "startMs": 52050,
+      "endMs": 55050,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "leave, and let another rig\nreturn later to produce it.",
+      "startMs": 55050,
+      "endMs": 59250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "To do that, the crew\nwould replace heavy mud",
+      "startMs": 59250,
+      "endMs": 62000,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "in the upper part of the well\nwith lighter seawater.",
+      "startMs": 62000,
+      "endMs": 65275,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "That meant the cement had to hold.",
+      "startMs": 65275,
+      "endMs": 67725,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "The cement job was\nthe first warning area.",
+      "startMs": 0,
+      "endMs": 3500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Near the bottom of the casing",
+      "startMs": 3500,
+      "endMs": 5375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "is a short section\ncalled the shoe track.",
+      "startMs": 5375,
+      "endMs": 8175,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It holds cement and valves\nthat should stop anything",
+      "startMs": 8175,
+      "endMs": 11350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "from the reservoir\ngetting inside the pipe.",
+      "startMs": 11350,
+      "endMs": 14525,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Centralizers are fittings that hold\ncasing in the middle of the hole,",
+      "startMs": 14525,
+      "endMs": 18225,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "so cement can surround it evenly.",
+      "startMs": 18225,
+      "endMs": 21250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Planning had considered\nmore of them than were finally used.",
+      "startMs": 21250,
+      "endMs": 25250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "There is also a tool\ncalled a cement bond log,",
+      "startMs": 25250,
+      "endMs": 28275,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "which checks how well cement\nhas set around the casing.",
+      "startMs": 28275,
+      "endMs": 31825,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "On the morning of 20 April,\nthe team decided,",
+      "startMs": 31825,
+      "endMs": 35225,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "following a decision process\nset in advance, not to run it.",
+      "startMs": 35225,
+      "endMs": 39675,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "So a lot now depended on one test.",
+      "startMs": 39675,
+      "endMs": 42600,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "It is called a negative pressure test.",
+      "startMs": 0,
+      "endMs": 3050,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The idea is simple.",
+      "startMs": 3050,
+      "endMs": 5225,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "You reduce the pressure\ninside the well,",
+      "startMs": 5225,
+      "endMs": 7525,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "so that the outside pressure\nis now higher than the inside.",
+      "startMs": 7525,
+      "endMs": 11600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Then you close it and watch.",
+      "startMs": 11600,
+      "endMs": 13850,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "If the barriers are good,\nnothing happens.",
+      "startMs": 13850,
+      "endMs": 16975,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "No flow, and no build-up of pressure.",
+      "startMs": 16975,
+      "endMs": 20075,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Think of a sealed empty bottle\nheld under water.",
+      "startMs": 20075,
+      "endMs": 23675,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "If it is sealed, it stays empty.",
+      "startMs": 23675,
+      "endMs": 26600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "That is not what happened.",
+      "startMs": 26600,
+      "endMs": 28950,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "After the pressure was bled off,",
+      "startMs": 28950,
+      "endMs": 30925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "it built back up on the drill pipe,",
+      "startMs": 30925,
+      "endMs": 32900,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "eventually to about 1,400 psi.",
+      "startMs": 32900,
+      "endMs": 36425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "But another line connected to the well,",
+      "startMs": 36425,
+      "endMs": 38450,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "called the kill line, showed no flow.",
+      "startMs": 38450,
+      "endMs": 41475,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Two readings that\nshould have agreed did not.",
+      "startMs": 41475,
+      "endMs": 44600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "One explanation offered was\nsomething called the bladder effect:",
+      "startMs": 44600,
+      "endMs": 48900,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "the idea that heavy fluid\nhigher up was pressing down",
+      "startMs": 48900,
+      "endMs": 52350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and creating the reading\non the drill pipe.",
+      "startMs": 52350,
+      "endMs": 55025,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The explanation was accepted.",
+      "startMs": 55025,
+      "endMs": 57725,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "At about 7:55 in the evening,\nthe test was recorded as good.",
+      "startMs": 57725,
+      "endMs": 62725,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Investigators later\nrejected that conclusion.",
+      "startMs": 62725,
+      "endMs": 66675,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The well was not sealed.",
+      "startMs": 66675,
+      "endMs": 68925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The crew now believed it was,",
+      "startMs": 68925,
+      "endMs": 70850,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and that belief shaped\nhow they read what came next.",
+      "startMs": 70850,
+      "endMs": 74250,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "At around 8:52 pm,\naccording to BP’s later modelling,",
+      "startMs": 0,
+      "endMs": 4425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "the well began to flow.",
+      "startMs": 4425,
+      "endMs": 6575,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Oil and gas were entering\nfrom the reservoir.",
+      "startMs": 6575,
+      "endMs": 10125,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Drillers call this a kick.",
+      "startMs": 10125,
+      "endMs": 12375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Caught early, a kick can be controlled.",
+      "startMs": 12375,
+      "endMs": 15375,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The clues were in the data.",
+      "startMs": 15375,
+      "endMs": 17650,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "More fluid was coming out of the well",
+      "startMs": 17650,
+      "endMs": 19838,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "than was being pumped in.",
+      "startMs": 19838,
+      "endMs": 21800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "At 9:08, the pumps\nwere stopped for a routine check.",
+      "startMs": 21800,
+      "endMs": 25750,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "With pumps off, the drill pipe pressure",
+      "startMs": 25750,
+      "endMs": 28175,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "should not have been climbing.",
+      "startMs": 28175,
+      "endMs": 30025,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It rose from about 1,017 to 1,263 psi",
+      "startMs": 30025,
+      "endMs": 36425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "in five and a half minutes.",
+      "startMs": 36425,
+      "endMs": 38550,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Pumping resumed.",
+      "startMs": 38550,
+      "endMs": 40625,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "At about 9:30, the crew noticed",
+      "startMs": 40625,
+      "endMs": 43088,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "a pressure reading that\ndid not make sense,",
+      "startMs": 43088,
+      "endMs": 45300,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and began to look into it.",
+      "startMs": 45300,
+      "endMs": 47400,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "By about 9:38, oil and gas",
+      "startMs": 47400,
+      "endMs": 50100,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "had passed the blowout preventer\nand were in the riser,",
+      "startMs": 50100,
+      "endMs": 53025,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "the large pipe connecting\nthe seabed to the rig.",
+      "startMs": 53025,
+      "endMs": 56425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "This was the point of no easy return.",
+      "startMs": 56425,
+      "endMs": 59600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Gas in the riser is already\nabove the main safety valves,",
+      "startMs": 59600,
+      "endMs": 63350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and it expands rapidly as it rises.",
+      "startMs": 63350,
+      "endMs": 66350,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "At about 9:41, the flow was sent",
+      "startMs": 0,
+      "endMs": 2775,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "to equipment on the rig\ncalled the mud-gas separator,",
+      "startMs": 2775,
+      "endMs": 5900,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and the blowout preventer\nwas activated.",
+      "startMs": 5900,
+      "endMs": 8950,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The separator was not built\nfor a flow that large.",
+      "startMs": 8950,
+      "endMs": 12525,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "BP’s investigation concluded",
+      "startMs": 12525,
+      "endMs": 14925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "that sending the flow overboard instead",
+      "startMs": 14925,
+      "endMs": 17238,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "might have given more time\nand reduced the consequences.",
+      "startMs": 17238,
+      "endMs": 21225,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Gas spread across the rig\nand found a source of ignition.",
+      "startMs": 21225,
+      "endMs": 25350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "At about 9:49 pm,\nthe first explosion came.",
+      "startMs": 25350,
+      "endMs": 29800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Eleven people were killed.",
+      "startMs": 32800,
+      "endMs": 35175,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Seventeen were injured.",
+      "startMs": 35175,
+      "endMs": 37475,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "One defence remained:\nthe blind shear ram.",
+      "startMs": 0,
+      "endMs": 3650,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It is a pair of steel blades",
+      "startMs": 3650,
+      "endMs": 5600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "designed to cut the drill pipe\nand seal the well.",
+      "startMs": 5600,
+      "endMs": 8950,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It did not seal it.",
+      "startMs": 8950,
+      "endMs": 10925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Investigators found\nthe drill pipe was off-centre,",
+      "startMs": 10925,
+      "endMs": 14075,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "so the blades could not close properly.",
+      "startMs": 14075,
+      "endMs": 16900,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The US Chemical Safety Board concluded",
+      "startMs": 16900,
+      "endMs": 19575,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "that pressure had buckled the pipe,",
+      "startMs": 19575,
+      "endMs": 21450,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and that the ram likely activated",
+      "startMs": 21450,
+      "endMs": 23325,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "on the night itself,\npuncturing the pipe.",
+      "startMs": 23325,
+      "endMs": 26425,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "BP’s earlier investigation\ngave a different timing,",
+      "startMs": 26425,
+      "endMs": 30150,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "about 33 hours later.",
+      "startMs": 30150,
+      "endMs": 32750,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The Chemical Safety Board also found",
+      "startMs": 32750,
+      "endMs": 35212,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "wiring faults and battery failures\nin the control systems.",
+      "startMs": 35212,
+      "endMs": 39200,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Oil flowed into the Gulf for 87 days.",
+      "startMs": 39200,
+      "endMs": 42550,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "It is tempting to look for one mistake",
+      "startMs": 0,
+      "endMs": 2350,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and one person to blame.",
+      "startMs": 2350,
+      "endMs": 4500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "That misses the point.",
+      "startMs": 4500,
+      "endMs": 6675,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Several protections failed,\none after another.",
+      "startMs": 6675,
+      "endMs": 10325,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "First: a test is only useful\nif a bad result can stop you.",
+      "startMs": 10325,
+      "endMs": 14875,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The reading was there.",
+      "startMs": 14875,
+      "endMs": 16925,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "It was explained away.",
+      "startMs": 16925,
+      "endMs": 19075,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Second: one success can\nswitch off your attention.",
+      "startMs": 19075,
+      "endMs": 22700,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "After the test was called good,",
+      "startMs": 22700,
+      "endMs": 24625,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "later warning signs\nwere easier to overlook.",
+      "startMs": 24625,
+      "endMs": 28000,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Third: a last line of defence\nis not a plan.",
+      "startMs": 28000,
+      "endMs": 31600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The blowout preventer\nwas there for emergencies,",
+      "startMs": 31600,
+      "endMs": 34500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and it did not save the well.",
+      "startMs": 34500,
+      "endMs": 36650,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Most of us will never\nstand on a drilling rig.",
+      "startMs": 36650,
+      "endMs": 40225,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "But many of us have seen a warning,",
+      "startMs": 40225,
+      "endMs": 42200,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "found a comfortable explanation,\nand carried on.",
+      "startMs": 42200,
+      "endMs": 45800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "So here is my question for you:",
+      "startMs": 45800,
+      "endMs": 47900,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "when a result is not what you expected,",
+      "startMs": 47900,
+      "endMs": 50100,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "do you investigate it, or explain it?",
+      "startMs": 50100,
+      "endMs": 53025,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "If you want to understand\nhow engineering fails,",
+      "startMs": 53025,
+      "endMs": 55800,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and how to stop it, subscribe.",
+      "startMs": 55800,
+      "endMs": 58450,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "See you in the next one.",
+      "startMs": 58450,
+      "endMs": 60275,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+]

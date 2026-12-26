@@ -20,6 +20,8 @@ import {
   gold,
 } from "./Composition";
 import { getSectionTiming } from "./fatalMistakesTiming";
+import type { Caption } from "@remotion/captions";
+import subtitles from "./subtitles.json";
 import { cues } from "./cues";
 
 const red = "#ed6744",
@@ -109,6 +111,34 @@ function heading(s: string, dark = false, size = 68) {
     </g>
   );
 }
+// Each MP3 and its subtitle track use the same section-local clock.
+function Subtitles({ track, t }: { track: Caption[]; t: number }) {
+  const ms = t * 1000;
+  const caption = track.find(
+    ({ startMs, endMs }) => startMs <= ms && ms < endMs,
+  );
+  if (!caption) return null;
+  const lines = caption.text.split("\n");
+  return (
+    <g>
+      <rect y={906} width={1920} height={174} fill="#050d14" />
+      {lines.map((line, i) => (
+        <text
+          key={i}
+          x={960}
+          y={lines.length === 1 ? 1002 : 970 + i * 62}
+          fontSize={53}
+          fontWeight={700}
+          textAnchor="middle"
+          fill="#fff"
+        >
+          {line}
+        </text>
+      ))}
+    </g>
+  );
+}
+
 type Shot = { t: number; c: number[]; end: number };
 function Scene({ index }: { index: number }) {
   const { fps, durationInFrames } = useVideoConfig();
@@ -123,7 +153,10 @@ function Scene({ index }: { index: number }) {
       fontFamily="Arial, sans-serif"
       style={{ background: "black" }}
     >
-      {shot({ t, c: cues[index], end: durationInFrames / fps })}
+      <g transform={[1, 2, 4].includes(index) ? "scale(1 .84)" : undefined}>
+        {shot({ t, c: cues[index], end: durationInFrames / fps })}
+      </g>
+      <Subtitles track={subtitles[index]} t={t} />
     </svg>
   );
 }
@@ -238,7 +271,12 @@ function well({ t, c }: Shot) {
             </Label>
             {active >= 2 && (
               <>
-                <path d="M1100 905v105h-60" fill="none" stroke={white} strokeWidth={3} />
+                <path
+                  d="M1100 905v105h-60"
+                  fill="none"
+                  stroke={white}
+                  strokeWidth={3}
+                />
                 <Label x={1300} y={905} end={1100}>
                   ≈ 18,360 ft down
                 </Label>
@@ -419,7 +457,7 @@ function cement({ t, c }: Shot) {
 function dial(x: number, name: string, value: number) {
   const angle = -126 + (252 * value) / 1400;
   return (
-    <g transform={`translate(${x} 518)`}>
+    <g transform={`translate(${x} 445) scale(.83)`}>
       <circle r={286} fill={steel} />
       <circle r={270} fill={white} />
       {range(43).map((i) => (
@@ -460,15 +498,15 @@ function test({ t, c }: Shot) {
       {dial(1390, "Kill line", 0)}
       {t >= c[4] &&
         t < c[8] &&
-        text("No flow and no pressure build-up", 960, 1000, 42, gold)}
+        text("No flow and no pressure build-up", 960, 857, 42, gold)}
       {t >= c[12] &&
         t < c[13] &&
-        text("Proposed explanation · Bladder effect", 960, 1020, 38, gold)}
-      {t >= c[14] && t < c[15] && text("7:55 pm", 530, 958, 40, gold)}
-      {t >= c[10] && t < c[15] && text("No flow", 1390, 958, 40, gold)}
+        text("Proposed explanation · Bladder effect", 960, 870, 38, gold)}
+      {t >= c[14] && t < c[15] && text("7:55 pm", 530, 813, 40, gold)}
+      {t >= c[10] && t < c[15] && text("No flow", 1390, 813, 40, gold)}
       {stamp > 0 && (
         <g
-          transform={`translate(960 532) rotate(-9) scale(${2 - stamp})`}
+          transform={`translate(960 445) rotate(-9) scale(${2 - stamp})`}
           opacity={stamp}
         >
           <rect
@@ -490,7 +528,7 @@ function test({ t, c }: Shot) {
           />
         </g>
       )}
-      {t >= c[16] && text("The well was not sealed", 960, 998, 44, gold)}
+      {t >= c[16] && text("The well was not sealed", 960, 857, 44, gold)}
     </>
   );
 }
@@ -622,7 +660,7 @@ function explosion({ t, c }: Shot) {
             />
           );
         })}
-        {text("Mud-gas separator", 960, 947, 56)}
+        {text("Mud-gas separator", 960, 865, 56)}
       </>
     );
   const spread = ease(ramp(t - c[3], dark - c[3] - 0.6));
@@ -705,7 +743,7 @@ function ram({ t, c }: Shot) {
         Drill pipe
       </Label>
       {t >= c[3] && (
-        <Label x={1420} y={797} end={1030} color={gold}>
+        <Label x={1420} y={785} end={1030} color={gold}>
           Off-centre
         </Label>
       )}
@@ -717,7 +755,7 @@ function ram({ t, c }: Shot) {
       )}
       {t >= c[4] && (
         <g>
-          <rect y={891} width={1920} height={189} fill={ink} />
+          <rect y={815} width={1920} height={189} fill={ink} />
           {text(
             t < c[5]
               ? "Chemical Safety Board · Likely that night"
@@ -727,7 +765,7 @@ function ram({ t, c }: Shot) {
                   ? "Wiring faults and battery failures"
                   : "Oil flowed into the Gulf for 87 days",
             960,
-            1008,
+            875,
             52,
             gold,
           )}
@@ -795,7 +833,7 @@ function lessons({ t, c, end }: Shot) {
                   ? "A warning and a comfortable explanation"
                   : "Investigate it, or explain it?",
           960,
-          933,
+          851,
           58,
           gold,
         )}
