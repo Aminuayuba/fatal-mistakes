@@ -1,0 +1,267 @@
+[
+  [
+    {
+      "text": "This pressure\nreading",
+      "startMs": 0,
+      "endMs": 1362,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "should have stopped\neverything.",
+      "startMs": 1362,
+      "endMs": 3270,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "1,400 psi",
+      "startMs": 3270,
+      "endMs": 4920,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "on the drill pipe,",
+      "startMs": 4920,
+      "endMs": 5945,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "while another line\nshowed no flow.",
+      "startMs": 5945,
+      "endMs": 8565,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "On the Deepwater\nHorizon,",
+      "startMs": 8565,
+      "endMs": 10340,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "the difference\nwas explained",
+      "startMs": 10340,
+      "endMs": 11878,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "as a bladder effect.",
+      "startMs": 11878,
+      "endMs": 13660,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The test\nwas accepted.",
+      "startMs": 13660,
+      "endMs": 15830,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Less than two\nhours later,",
+      "startMs": 15830,
+      "endMs": 17505,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "the rig exploded.",
+      "startMs": 17505,
+      "endMs": 19275,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Eleven people died.",
+      "startMs": 19275,
+      "endMs": 21470,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "The Deepwater\nHorizon",
+      "startMs": 0,
+      "endMs": 1500,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "had a last line\nof defence:",
+      "startMs": 1500,
+      "endMs": 3250,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "two steel blades",
+      "startMs": 3250,
+      "endMs": 4475,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "built to cut the pipe",
+      "startMs": 4475,
+      "endMs": 5488,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and seal the well.",
+      "startMs": 5488,
+      "endMs": 7070,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "They didn't seal it.",
+      "startMs": 7070,
+      "endMs": 8890,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The drill pipe\nwas off centre.",
+      "startMs": 8890,
+      "endMs": 11310,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The US Chemical\nSafety Board",
+      "startMs": 11310,
+      "endMs": 13472,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "concluded that\npressure",
+      "startMs": 13472,
+      "endMs": 14610,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "had buckled it,",
+      "startMs": 14610,
+      "endMs": 15585,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "and the blades",
+      "startMs": 15585,
+      "endMs": 16372,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "likely punctured it\ninstead.",
+      "startMs": 16372,
+      "endMs": 18530,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ],
+  [
+    {
+      "text": "8:52 pm.",
+      "startMs": 0,
+      "endMs": 2220,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "BP's modelling",
+      "startMs": 2220,
+      "endMs": 3732,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "shows the well\nstarting to flow.",
+      "startMs": 3732,
+      "endMs": 5990,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "9:08.",
+      "startMs": 5990,
+      "endMs": 7835,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Pressure climbs",
+      "startMs": 7835,
+      "endMs": 8985,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "while the pumps\nare off.",
+      "startMs": 8985,
+      "endMs": 10605,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "About 9:30.",
+      "startMs": 10605,
+      "endMs": 12600,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The crew notices\nsomething wrong.",
+      "startMs": 12600,
+      "endMs": 15170,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "9:38.",
+      "startMs": 15170,
+      "endMs": 17115,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "Gas is in the riser,",
+      "startMs": 17115,
+      "endMs": 18590,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "heading for the rig.",
+      "startMs": 18590,
+      "endMs": 20285,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "9:49.",
+      "startMs": 20285,
+      "endMs": 22280,
+      "timestampMs": null,
+      "confidence": null
+    },
+    {
+      "text": "The first explosion.",
+      "startMs": 22280,
+      "endMs": 24350,
+      "timestampMs": null,
+      "confidence": null
+    }
+  ]
+]

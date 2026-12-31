@@ -1,0 +1,476 @@
+[
+  {
+    "cues": [
+      0.0,
+      3.475,
+      6.65
+    ],
+    "frames": 345,
+    "captions": [
+      {
+        "text": "Two walkways fell into a crowded hotel lobby.",
+        "startMs": 205,
+        "endMs": 3215,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "One hundred and fourteen people died.",
+        "startMs": 3705,
+        "endMs": 6390,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "And one of the causes was a change\nto how two steel rods were arranged.",
+        "startMs": 6855,
+        "endMs": 11240,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      5.2,
+      7.675,
+      13.8,
+      16.175,
+      19.275,
+      24.075,
+      26.7
+    ],
+    "frames": 957,
+    "captions": [
+      {
+        "text": "It was a Friday evening at the\nHyatt Regency hotel in Kansas City.",
+        "startMs": 180,
+        "endMs": 4940,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The lobby was full for a dance.",
+        "startMs": 5405,
+        "endMs": 7415,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Above the floor, walkways crossed the open space,",
+        "startMs": 7880,
+        "endMs": 10892,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "hanging from the ceiling on steel rods.",
+        "startMs": 10892,
+        "endMs": 13540,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "People stood on them to watch.",
+        "startMs": 13980,
+        "endMs": 15915,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Three walkways mattered to the design.",
+        "startMs": 16405,
+        "endMs": 19015,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The fourth floor walkway hung directly\nabove the second floor walkway.",
+        "startMs": 19455,
+        "endMs": 23815,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The third floor one stood apart.",
+        "startMs": 24280,
+        "endMs": 26440,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "At about five past seven, the fourth\nand second floor walkways came down.",
+        "startMs": 26880,
+        "endMs": 31640,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      2.325,
+      7.15,
+      10.325,
+      13.525,
+      19.625,
+      22.75
+    ],
+    "frames": 768,
+    "captions": [
+      {
+        "text": "The first design was simple.",
+        "startMs": 180,
+        "endMs": 2065,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "One long rod would hang from the\nceiling and pass through both walkways.",
+        "startMs": 2555,
+        "endMs": 6890,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Under each walkway, a nut would hold it up.",
+        "startMs": 7355,
+        "endMs": 10065,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "So each nut carried only its own walkway.",
+        "startMs": 10530,
+        "endMs": 13265,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The rod carried both, but the fourth\nfloor connection did not have",
+        "startMs": 13705,
+        "endMs": 17430,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "to hold the walkway below.",
+        "startMs": 17430,
+        "endMs": 19365,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Imagine two people hanging from one rope.",
+        "startMs": 19830,
+        "endMs": 22490,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Each grips the rope with their own hands.",
+        "startMs": 22955,
+        "endMs": 25340,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      4.35,
+      9.375,
+      13.725,
+      19.05,
+      22.05,
+      23.85,
+      28.3,
+      31.625
+    ],
+    "frames": 1065,
+    "captions": [
+      {
+        "text": "During construction, the steel\nfabricator proposed a change.",
+        "startMs": 205,
+        "endMs": 4090,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Threading one very long rod was\nawkward, so they used two shorter ones.",
+        "startMs": 4580,
+        "endMs": 9115,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The first rod ran from the ceiling\nto the fourth floor walkway.",
+        "startMs": 9555,
+        "endMs": 13465,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The second hung from the fourth floor walkway\nand held the second floor one below it.",
+        "startMs": 13905,
+        "endMs": 18790,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "On a drawing, it looks almost the same.",
+        "startMs": 19255,
+        "endMs": 21790,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "It was not.",
+        "startMs": 22305,
+        "endMs": 23590,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Now the second person is hanging\nfrom the first person’s legs.",
+        "startMs": 24105,
+        "endMs": 28040,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The first person’s hands must hold them both.",
+        "startMs": 28480,
+        "endMs": 31365,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The load on the fourth floor\nconnection roughly doubled.",
+        "startMs": 31830,
+        "endMs": 35240,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      3.2,
+      6.775,
+      20.1,
+      24.05,
+      30.1
+    ],
+    "frames": 1051,
+    "captions": [
+      {
+        "text": "Here is the part many retellings leave out.",
+        "startMs": 205,
+        "endMs": 2940,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The original design was not good enough either.",
+        "startMs": 3380,
+        "endMs": 6515,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Investigators from the National\nBureau of Standards found that even",
+        "startMs": 7005,
+        "endMs": 10855,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "with one continuous rod, the connection\nwould have had only about sixty percent",
+        "startMs": 10855,
+        "endMs": 15542,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "of the capacity the Kansas City building code expected.",
+        "startMs": 15542,
+        "endMs": 19840,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The change then doubled the load\non that already weak point.",
+        "startMs": 20280,
+        "endMs": 23790,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The connection failed at about thirty-one percent",
+        "startMs": 24230,
+        "endMs": 27030,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "of what the code expected it to withstand.",
+        "startMs": 27030,
+        "endMs": 29840,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The walkways had very little capacity\nto spare beyond their own weight.",
+        "startMs": 30280,
+        "endMs": 34765,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      2.7,
+      5.975,
+      12.375,
+      16.45,
+      21.35,
+      28.6
+    ],
+    "frames": 935,
+    "captions": [
+      {
+        "text": "Each beam was a hollow steel box.",
+        "startMs": 205,
+        "endMs": 2440,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The rod passed through it, with a nut underneath.",
+        "startMs": 2905,
+        "endMs": 5715,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Investigators concluded the failure most likely",
+        "startMs": 6205,
+        "endMs": 9205,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "began at one connection on the fourth floor.",
+        "startMs": 9205,
+        "endMs": 12115,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The steel around the rod gave\nway and the nut pulled through.",
+        "startMs": 12555,
+        "endMs": 16190,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Once one connection failed, the others\ncould not carry the extra load.",
+        "startMs": 16655,
+        "endMs": 21090,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The investigation did not find\nthat poor materials or poor",
+        "startMs": 21530,
+        "endMs": 24880,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "workmanship played a significant part in starting it.",
+        "startMs": 24880,
+        "endMs": 28340,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The problem was in the design.",
+        "startMs": 28780,
+        "endMs": 30890,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  },
+  {
+    "cues": [
+      0.0,
+      5.45,
+      7.725,
+      11.425,
+      16.325,
+      21.075,
+      25.3
+    ],
+    "frames": 875,
+    "captions": [
+      {
+        "text": "A change made to simplify construction\nneeded to be checked like a new design.",
+        "startMs": 205,
+        "endMs": 5190,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "The load path had changed.",
+        "startMs": 5655,
+        "endMs": 7465,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "First: ask where the force goes after any change.",
+        "startMs": 7955,
+        "endMs": 11165,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Second: a small change on paper can\nbe a big change in a structure.",
+        "startMs": 11655,
+        "endMs": 16065,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Third: an approval only protects\npeople if someone actually checks.",
+        "startMs": 16555,
+        "endMs": 20815,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "If you had seen these two drawings,\nwould you have spotted the difference?",
+        "startMs": 21255,
+        "endMs": 25040,
+        "timestampMs": null,
+        "confidence": null
+      },
+      {
+        "text": "Tell me in the comments, and\nsubscribe for the next one.",
+        "startMs": 25505,
+        "endMs": 28890,
+        "timestampMs": null,
+        "confidence": null
+      }
+    ]
+  }
+]
